@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "youtube": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "@kirbah/mcp-youtube"],
+      "env": {
+        "YOUTUBE_API_KEY": "YOUR_YOUTUBE_API_KEY_HERE"
+      }
+    },
+    "notion": {
+      "type": "http",
+      "url": "https://mcp.notion.com/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_NOTION_TOKEN_HERE"
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+# API Keys and Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# NOTE: .mcp.json is INCLUDED (has placeholder keys, not real ones)
+# After cloning, users replace YOUR_..._HERE with actual keys
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+
+# Obsidian (personal workspace state)
+.obsidian/
+
+# Node
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temporary
+*.tmp
+*.temp
+*.log
+
+# Claude Code local state
+.claude/settings.local.json
+.claude/agent-memory/
+.claude/agent-memory-local/
+.claude/temp/
+.claude/tasks/

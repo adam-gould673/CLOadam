@@ -1,0 +1,651 @@
+<mxfile host="app.diagrams.net">
+<diagram name="Business Overview" id="page-1">
+<mxGraphModel dx="1260" dy="1600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1600" pageHeight="1800" math="0" shadow="0">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="p1-title" value="SPACE TO SCALE AI - BUSINESS MAP" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#1a1a2e;" vertex="1" parent="1">
+<mxGeometry x="300" y="20" width="600" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="p1-subtitle" value="AI Upskilling + Implementation for SaaS Revenue Teams" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=12;fontColor=#666666;" vertex="1" parent="1">
+<mxGeometry x="300" y="55" width="600" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="p1-header-traffic" value="TRAFFIC" style="text;html=1;fillColor=#1a1a2e;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="40" y="90" width="150" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="p1-header-converters" value="CONVERTERS" style="text;html=1;fillColor=#1a1a2e;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="200" y="90" width="150" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="p1-header-products" value="PRODUCTS" style="text;html=1;fillColor=#1a1a2e;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="360" y="90" width="180" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="p1-header-funnels" value="FUNNELS" style="text;html=1;fillColor=#1a1a2e;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="550" y="90" width="150" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="p1-header-math" value="MATH" style="text;html=1;fillColor=#1a1a2e;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="710" y="90" width="150" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="p1-header-team" value="TEAM" style="text;html=1;fillColor=#1a1a2e;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="870" y="90" width="120" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="p1-header-goals" value="GOALS" style="text;html=1;fillColor=#1a1a2e;fontColor=#ffffff;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="1000" y="90" width="170" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="p1-traffic-1" value="Network Referrals&#xa;(AE Relationships)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="40" y="130" width="150" height="45" as="geometry"/>
+</mxCell>
+<mxCell id="p1-traffic-2" value="LinkedIn Content&#xa;+ Warm DMs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;dashed=1;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="40" y="185" width="150" height="45" as="geometry"/>
+</mxCell>
+<mxCell id="p1-traffic-3" value="Cold Email&#xa;Campaigns" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;dashed=1;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="40" y="240" width="150" height="45" as="geometry"/>
+</mxCell>
+<mxCell id="p1-conv-1" value="GHL Calendar&#xa;→ Discovery Call" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="200" y="130" width="150" height="45" as="geometry"/>
+</mxCell>
+<mxCell id="p1-conv-2" value="IC Course&#xa;Landing Page" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;dashed=1;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="200" y="185" width="150" height="45" as="geometry"/>
+</mxCell>
+<mxCell id="p1-prod-1" value="IC Sales Course&#xa;$997" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4DA6FF;strokeColor=#3399FF;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="360" y="130" width="180" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="p1-prod-2" value="Sprint 1: Audit + Roadmap&#xa;+ Asset Building ($5-10K)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4DA6FF;strokeColor=#3399FF;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="360" y="180" width="180" height="45" as="geometry"/>
+</mxCell>
+<mxCell id="p1-prod-3" value="Sprint 2+: Workflows&#xa;+ AI Agents ($5-10K)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4DA6FF;strokeColor=#3399FF;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="360" y="235" width="180" height="45" as="geometry"/>
+</mxCell>
+<mxCell id="p1-prod-4" value="Community + Office Hours&#xa;$299/mo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4DA6FF;strokeColor=#3399FF;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="360" y="290" width="180" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="p1-funnel-1" value="IC Course:&#xa;Content → Sales Page&#xa;→ Purchase" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9370DB;strokeColor=#7B68EE;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="550" y="130" width="150" height="55" as="geometry"/>
+</mxCell>
+<mxCell id="p1-funnel-2" value="Sprint:&#xa;Discovery → Proposal&#xa;→ Close" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9370DB;strokeColor=#7B68EE;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="550" y="195" width="150" height="55" as="geometry"/>
+</mxCell>
+<mxCell id="p1-math-title" value="STATUS" style="text;html=1;fillColor=#e8f5e9;fontColor=#1a1a2e;align=center;verticalAlign=middle;fontSize=10;fontStyle=1;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="710" y="130" width="150" height="25" as="geometry"/>
+</mxCell>
+<mxCell id="p1-math-status" value="Pre-Revenue" style="text;html=1;fillColor=#fff3e0;fontColor=#e65100;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="710" y="160" width="150" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="p1-math-targets" value="TARGETS" style="text;html=1;fillColor=#e8f5e9;fontColor=#1a1a2e;align=center;verticalAlign=middle;fontSize=10;fontStyle=1;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="710" y="200" width="150" height="25" as="geometry"/>
+</mxCell>
+<mxCell id="p1-math-t1" value="Course: $997/sale" style="text;html=1;fillColor=#ffffff;fontColor=#333333;align=left;verticalAlign=middle;fontSize=10;rounded=1;strokeColor=#e0e0e0;" vertex="1" parent="1">
+<mxGeometry x="710" y="230" width="150" height="25" as="geometry"/>
+</mxCell>
+<mxCell id="p1-math-t2" value="Sprint: $5-10K each" style="text;html=1;fillColor=#ffffff;fontColor=#333333;align=left;verticalAlign=middle;fontSize=10;rounded=1;strokeColor=#e0e0e0;" vertex="1" parent="1">
+<mxGeometry x="710" y="260" width="150" height="25" as="geometry"/>
+</mxCell>
+<mxCell id="p1-math-t3" value="Community: $299/mo" style="text;html=1;fillColor=#ffffff;fontColor=#333333;align=left;verticalAlign=middle;fontSize=10;rounded=1;strokeColor=#e0e0e0;" vertex="1" parent="1">
+<mxGeometry x="710" y="290" width="150" height="25" as="geometry"/>
+</mxCell>
+<mxCell id="p1-team-1" value="Solo Founder" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="870" y="130" width="120" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="p1-team-2" value="Online Delivery&#xa;(Recorded Sessions)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="870" y="180" width="120" height="45" as="geometry"/>
+</mxCell>
+<mxCell id="p1-goal-1" value="Book discovery calls&#xa;with SaaS leaders" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="1000" y="130" width="170" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="p1-goal-2" value="Close first sprint&#xa;engagement" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="1000" y="180" width="170" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="p1-goal-3" value="Ship IC Sales Course" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="1000" y="230" width="170" height="35" as="geometry"/>
+</mxCell>
+<mxCell id="p1-goal-4" value="Build case studies&#xa;from sprints" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="1000" y="275" width="170" height="40" as="geometry"/>
+</mxCell>
+<mxCell id="bt-title" value="BOW-TIE FUNNEL: SPACE TO SCALE AI" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#1a1a2e;" vertex="1" parent="1">
+<mxGeometry x="300" y="380" width="600" height="35" as="geometry"/>
+</mxCell>
+<mxCell id="bt-subtitle" value="Two Paths: IC Course ($997) + Sprint Business ($5-10K)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=12;fontColor=#666666;" vertex="1" parent="1">
+<mxGeometry x="300" y="410" width="600" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-acq-label" value="ACQUISITION" style="text;html=1;strokeColor=none;fillColor=#e3f2fd;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;fontColor=#1565c0;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="40" y="450" width="420" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-commit-label" value="COMMIT" style="text;html=1;strokeColor=none;fillColor=#fff3e0;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;fontColor=#e65100;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="480" y="450" width="160" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-delivery-label" value="DELIVERY" style="text;html=1;strokeColor=none;fillColor=#e8f5e9;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;fontColor=#2e7d32;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="660" y="450" width="460" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-stage1" value="AWARENESS" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#666666;" vertex="1" parent="1">
+<mxGeometry x="40" y="490" width="130" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-stage2" value="NURTURING" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#666666;" vertex="1" parent="1">
+<mxGeometry x="185" y="490" width="130" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-stage3" value="CONSIDERATION" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#666666;" vertex="1" parent="1">
+<mxGeometry x="330" y="490" width="130" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-stage4" value="CONVERSION" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#666666;" vertex="1" parent="1">
+<mxGeometry x="490" y="490" width="140" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-stage5" value="ONBOARDING" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#666666;" vertex="1" parent="1">
+<mxGeometry x="660" y="490" width="140" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-stage6" value="LAUNCH" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#666666;" vertex="1" parent="1">
+<mxGeometry x="815" y="490" width="140" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-stage7" value="RESULTS" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#666666;" vertex="1" parent="1">
+<mxGeometry x="970" y="490" width="140" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-cv-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#e65100;strokeWidth=3;" vertex="1" parent="1">
+<mxGeometry x="480" y="510" width="160" height="200" as="geometry"/>
+</mxCell>
+<mxCell id="bt-path-course" value="IC COURSE PATH" style="text;html=1;strokeColor=none;fillColor=#4DA6FF;align=center;verticalAlign=middle;fontSize=9;fontStyle=1;fontColor=#ffffff;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="40" y="515" width="100" height="18" as="geometry"/>
+</mxCell>
+<mxCell id="bt-path-sprint" value="SPRINT PATH" style="text;html=1;strokeColor=none;fillColor=#9370DB;align=center;verticalAlign=middle;fontSize=9;fontStyle=1;fontColor=#ffffff;rounded=1;" vertex="1" parent="1">
+<mxGeometry x="40" y="620" width="100" height="18" as="geometry"/>
+</mxCell>
+<mxCell id="bt-aw-1" value="LinkedIn Content" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="40" y="540" width="130" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-aw-2" value="Network Posts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="40" y="575" width="130" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-aw-3" value="AE Referrals" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="40" y="645" width="130" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-aw-4" value="Cold Email" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;dashed=1;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="40" y="680" width="130" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-nu-1" value="Free Content" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="185" y="540" width="130" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-nu-2" value="Course Landing Page" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;dashed=1;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="185" y="575" width="130" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-nu-3" value="Discovery Call" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="185" y="645" width="130" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-nu-4" value="Relationship Building" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="185" y="680" width="130" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-co-1" value="Course Sales Page" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="330" y="540" width="130" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-co-2" value="70% Admin Reduction&#xa;Promise" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="330" y="575" width="130" height="35" as="geometry"/>
+</mxCell>
+<mxCell id="bt-co-3" value="Proposal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="330" y="645" width="130" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-co-4" value="ROI Conversation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="330" y="680" width="130" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-cv-1" value="Course Purchase" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFD166;strokeColor=#f4a261;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="495" y="540" width="130" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-cv-2" value="$997" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4DA6FF;strokeColor=#3399FF;fontColor=#ffffff;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="495" y="575" width="130" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-cv-3" value="Sprint Agreement" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFD166;strokeColor=#f4a261;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="495" y="645" width="130" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-cv-4" value="$5-10K" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4DA6FF;strokeColor=#3399FF;fontColor=#ffffff;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="495" y="680" width="130" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-on-1" value="Course Access" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="660" y="540" width="140" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-on-2" value="Welcome Sequence" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="660" y="575" width="140" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-on-3" value="Kickoff Call" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="660" y="645" width="140" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-on-4" value="CRM Access + Audit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="660" y="680" width="140" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-la-1" value="Module 1 Starts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="815" y="540" width="140" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-la-2" value="Quick Wins" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="815" y="575" width="140" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-la-3" value="Roadmap Delivered" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="815" y="645" width="140" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-la-4" value="Asset Building Begins" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="815" y="680" width="140" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-re-1" value="70% Admin Reduction" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b2f2bb;strokeColor=#2f9e44;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="970" y="540" width="140" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-re-2" value="Intro to Leadership&#xa;→ Sprint Path" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b2f2bb;strokeColor=#2f9e44;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="970" y="575" width="140" height="35" as="geometry"/>
+</mxCell>
+<mxCell id="bt-re-3" value="Workflows Live&#xa;+ Team Upskilled" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b2f2bb;strokeColor=#2f9e44;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="970" y="645" width="140" height="35" as="geometry"/>
+</mxCell>
+<mxCell id="bt-re-4" value="Case Study&#xa;+ Community Upsell" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b2f2bb;strokeColor=#2f9e44;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="970" y="685" width="140" height="35" as="geometry"/>
+</mxCell>
+<mxCell id="bt-arrow1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry">
+<mxPoint x="170" y="590" as="sourcePoint"/>
+<mxPoint x="185" y="590" as="targetPoint"/>
+</mxGeometry>
+</mxCell>
+<mxCell id="bt-arrow2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry">
+<mxPoint x="315" y="590" as="sourcePoint"/>
+<mxPoint x="330" y="590" as="targetPoint"/>
+</mxGeometry>
+</mxCell>
+<mxCell id="bt-arrow3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#e65100;strokeWidth=3;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry">
+<mxPoint x="460" y="590" as="sourcePoint"/>
+<mxPoint x="495" y="590" as="targetPoint"/>
+</mxGeometry>
+</mxCell>
+<mxCell id="bt-arrow4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2e7d32;strokeWidth=3;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry">
+<mxPoint x="625" y="590" as="sourcePoint"/>
+<mxPoint x="660" y="590" as="targetPoint"/>
+</mxGeometry>
+</mxCell>
+<mxCell id="bt-arrow5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry">
+<mxPoint x="800" y="590" as="sourcePoint"/>
+<mxPoint x="815" y="590" as="targetPoint"/>
+</mxGeometry>
+</mxCell>
+<mxCell id="bt-arrow6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry">
+<mxPoint x="955" y="590" as="sourcePoint"/>
+<mxPoint x="970" y="590" as="targetPoint"/>
+</mxGeometry>
+</mxCell>
+<mxCell id="bt-flywheel" value="" style="curved=1;endArrow=classic;html=1;strokeColor=#9370DB;strokeWidth=3;dashed=1;exitX=0.5;exitY=1;entryX=0.5;entryY=1;" edge="1" parent="1">
+<mxGeometry width="50" height="50" relative="1" as="geometry">
+<mxPoint x="1040" y="610" as="sourcePoint"/>
+<mxPoint x="105" y="645" as="targetPoint"/>
+<Array as="points">
+<mxPoint x="1040" y="740"/>
+<mxPoint x="570" y="765"/>
+<mxPoint x="105" y="740"/>
+</Array>
+</mxGeometry>
+</mxCell>
+<mxCell id="bt-flywheel-label" value="FLYWHEEL: Course buyers intro you to leadership → Sprint path" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=9;fontStyle=2;fontColor=#9370DB;" vertex="1" parent="1">
+<mxGeometry x="350" y="770" width="400" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-metrics-header" value="KEY METRICS" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a1a2e;fontColor=#ffffff;fontSize=12;fontStyle=1;align=center;" vertex="1" parent="1">
+<mxGeometry x="40" y="810" width="1070" height="30" as="geometry"/>
+</mxCell>
+<mxCell id="bt-metric-1" value="Impressions" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+<mxGeometry x="40" y="845" width="130" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-metric-2" value="Subscribers" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+<mxGeometry x="185" y="845" width="130" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-metric-3" value="Engagement" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+<mxGeometry x="330" y="845" width="130" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-metric-4" value="Conv. Rate" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+<mxGeometry x="495" y="845" width="130" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-metric-5" value="Activation" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+<mxGeometry x="660" y="845" width="140" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-metric-6" value="Time to Value" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+<mxGeometry x="815" y="845" width="140" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-metric-7" value="Referrals" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=10;fontStyle=2;" vertex="1" parent="1">
+<mxGeometry x="970" y="845" width="140" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-badge-1" value="Increase" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#40c057;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="55" y="870" width="100" height="25" as="geometry"/>
+</mxCell>
+<mxCell id="bt-badge-2" value="Increase" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#40c057;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="200" y="870" width="100" height="25" as="geometry"/>
+</mxCell>
+<mxCell id="bt-badge-3" value="Increase" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#40c057;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="345" y="870" width="100" height="25" as="geometry"/>
+</mxCell>
+<mxCell id="bt-badge-4" value="Increase" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#40c057;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="510" y="870" width="100" height="25" as="geometry"/>
+</mxCell>
+<mxCell id="bt-badge-5" value="Increase" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#40c057;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="680" y="870" width="100" height="25" as="geometry"/>
+</mxCell>
+<mxCell id="bt-badge-6" value="Reduce" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fa5252;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="835" y="870" width="100" height="25" as="geometry"/>
+</mxCell>
+<mxCell id="bt-badge-7" value="Increase" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#40c057;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="990" y="870" width="100" height="25" as="geometry"/>
+</mxCell>
+<mxCell id="bt-legend-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#e9ecef;" vertex="1" parent="1">
+<mxGeometry x="40" y="920" width="700" height="45" as="geometry"/>
+</mxCell>
+<mxCell id="bt-legend-title" value="LEGEND:" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="50" y="932" width="60" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-active" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#90EE90;strokeColor=#82b366;" vertex="1" parent="1">
+<mxGeometry x="115" y="935" width="15" height="15" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-active-l" value="Active" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=9;" vertex="1" parent="1">
+<mxGeometry x="133" y="932" width="45" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-decision" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFD166;strokeColor=#f4a261;" vertex="1" parent="1">
+<mxGeometry x="185" y="935" width="15" height="15" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-decision-l" value="Decision" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=9;" vertex="1" parent="1">
+<mxGeometry x="203" y="932" width="50" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-conversion" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4DA6FF;strokeColor=#3399FF;" vertex="1" parent="1">
+<mxGeometry x="260" y="935" width="15" height="15" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-conversion-l" value="Conversion" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=9;" vertex="1" parent="1">
+<mxGeometry x="278" y="932" width="60" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-delivery" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+<mxGeometry x="345" y="935" width="15" height="15" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-delivery-l" value="Delivery" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=9;" vertex="1" parent="1">
+<mxGeometry x="363" y="932" width="50" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-results" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b2f2bb;strokeColor=#2f9e44;" vertex="1" parent="1">
+<mxGeometry x="420" y="935" width="15" height="15" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-results-l" value="Results" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=9;" vertex="1" parent="1">
+<mxGeometry x="438" y="932" width="45" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-planned" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;dashed=1;strokeWidth=2;" vertex="1" parent="1">
+<mxGeometry x="490" y="935" width="15" height="15" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-planned-l" value="Planned" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=9;" vertex="1" parent="1">
+<mxGeometry x="508" y="932" width="45" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-course" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4DA6FF;strokeColor=#3399FF;" vertex="1" parent="1">
+<mxGeometry x="560" y="935" width="15" height="15" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-course-l" value="IC Course Path" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=9;" vertex="1" parent="1">
+<mxGeometry x="578" y="932" width="75" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-sprint" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9370DB;strokeColor=#7B68EE;" vertex="1" parent="1">
+<mxGeometry x="660" y="935" width="15" height="15" as="geometry"/>
+</mxCell>
+<mxCell id="bt-leg-sprint-l" value="Sprint Path" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=9;" vertex="1" parent="1">
+<mxGeometry x="678" y="932" width="60" height="20" as="geometry"/>
+</mxCell>
+</root>
+</mxGraphModel>
+</diagram>
+<diagram name="Lead Generation" id="page-2">
+<mxGraphModel dx="1900" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2200" pageHeight="900" math="0" shadow="0">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<!-- Back to Overview link -->
+<mxCell id="p2-back" value="&lt;a&gt;Back to Overview&lt;/a&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=10;link=data:page/id,page-1;" vertex="1" parent="1">
+<mxGeometry x="40" y="10" width="130" height="25" as="geometry"/>
+</mxCell>
+<!-- Pool container -->
+<mxCell id="p2-pool" value="LEAD GENERATION" style="shape=table;startSize=20;container=1;collapsible=0;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;fillColor=#f5f5f5;strokeColor=#666666;swimlaneHead=0;swimlaneBody=0;horizontal=0;fontSize=12;" vertex="1" parent="1">
+<mxGeometry x="40" y="50" width="1920" height="560" as="geometry"/>
+</mxCell>
+<!-- Owner Lane -->
+<mxCell id="p2-lane-owner" value="Owner" style="swimlane;startSize=20;horizontal=0;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=10;" vertex="1" parent="p2-pool">
+<mxGeometry x="20" width="1900" height="130" as="geometry"/>
+</mxCell>
+<!-- Channel 1: LinkedIn Content - Owner steps (row 1, Y=15) -->
+<mxCell id="p2-step-1" value="Create LinkedIn&#xa;Content" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1;fontSize=10;" vertex="1" parent="p2-lane-owner">
+<mxGeometry x="40" y="10" width="120" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="p2-step-2" value="Publish on&#xa;LinkedIn" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1;fontSize=10;" vertex="1" parent="p2-lane-owner">
+<mxGeometry x="220" y="10" width="120" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="p2-step-3" value="Engage Comments&#xa;+ DMs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1;fontSize=10;" vertex="1" parent="p2-lane-owner">
+<mxGeometry x="400" y="10" width="120" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="p2-step-4" value="Direct Prospects&#xa;to Website" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1;fontSize=10;" vertex="1" parent="p2-lane-owner">
+<mxGeometry x="580" y="10" width="120" height="50" as="geometry"/>
+</mxCell>
+<!-- Channel 3: Referrals - Owner steps (row 2, Y=70) -->
+<mxCell id="p2-step-5" value="Leverage AE&#xa;Relationships" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1;fontSize=10;" vertex="1" parent="p2-lane-owner">
+<mxGeometry x="40" y="70" width="120" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="p2-step-6" value="Systematic&#xa;Referral Asks" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fff0;strokeColor=#90EE90;strokeWidth=3;fontSize=10;" vertex="1" parent="p2-lane-owner">
+<mxGeometry x="220" y="70" width="120" height="50" as="geometry"/>
+</mxCell>
+<!-- Handle Warm Replies (from outbound) -->
+<mxCell id="p2-step-7" value="Handle Warm&#xa;Replies" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1;fontSize=10;" vertex="1" parent="p2-lane-owner">
+<mxGeometry x="830" y="70" width="120" height="50" as="geometry"/>
+</mxCell>
+<!-- AI System Lane -->
+<mxCell id="p2-lane-ai" value="AI System" style="swimlane;startSize=20;horizontal=0;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;fontSize=10;" vertex="1" parent="p2-pool">
+<mxGeometry x="20" y="130" width="1900" height="190" as="geometry"/>
+</mxCell>
+<!-- Channel 1 AI steps (row 1, Y=20) -->
+<mxCell id="p2-decision-1" value="Website&#xa;Fork" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFD166;strokeColor=#f4a261;fontSize=9;" vertex="1" parent="p2-lane-ai">
+<mxGeometry x="760" y="10" width="90" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="p2-step-8" value="AI Readiness&#xa;Quiz" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1;fontSize=10;" vertex="1" parent="p2-lane-ai">
+<mxGeometry x="940" y="15" width="120" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="p2-step-9" value="Email&#xa;Captured" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1;fontSize=10;" vertex="1" parent="p2-lane-ai">
+<mxGeometry x="1140" y="15" width="120" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="p2-step-10" value="Results Page&#xa;+ Book Call CTA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1;fontSize=10;" vertex="1" parent="p2-lane-ai">
+<mxGeometry x="1340" y="15" width="120" height="50" as="geometry"/>
+</mxCell>
+<!-- Channel 2: Outbound AI steps (row 2, Y=110) -->
+<mxCell id="p2-step-11" value="Build Strategy&#xa;+ Find Leads" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1;fontSize=10;" vertex="1" parent="p2-lane-ai">
+<mxGeometry x="40" y="110" width="120" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="p2-step-12" value="Build Personalized&#xa;Messages" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1;fontSize=10;" vertex="1" parent="p2-lane-ai">
+<mxGeometry x="220" y="110" width="120" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="p2-decision-2" value="Send via&#xa;SmartLead" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFD166;strokeColor=#f4a261;fontSize=9;" vertex="1" parent="p2-lane-ai">
+<mxGeometry x="400" y="105" width="90" height="60" as="geometry"/>
+</mxCell>
+<!-- VSL Page (IC path from website fork) -->
+<mxCell id="p2-step-13" value="VSL Page&#xa;(IC Path)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1;fontSize=10;" vertex="1" parent="p2-lane-ai">
+<mxGeometry x="1060" y="110" width="120" height="50" as="geometry"/>
+</mxCell>
+<!-- Nurture Sequence -->
+<mxCell id="p2-step-14" value="GHL Nurture&#xa;Sequence (6 emails)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=1;fontSize=10;" vertex="1" parent="p2-lane-ai">
+<mxGeometry x="1280" y="110" width="130" height="50" as="geometry"/>
+</mxCell>
+<!-- Team Lane (empty) -->
+<mxCell id="p2-lane-team" value="Team" style="swimlane;startSize=20;horizontal=0;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=10;" vertex="1" parent="p2-pool">
+<mxGeometry x="20" y="320" width="1900" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="p2-team-note" value="(No team roles currently)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=9;fontColor=#999999;fontStyle=2;" vertex="1" parent="p2-lane-team">
+<mxGeometry x="840" y="25" width="150" height="30" as="geometry"/>
+</mxCell>
+<!-- Output Lane -->
+<mxCell id="p2-lane-output" value="Output" style="swimlane;startSize=20;horizontal=0;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=10;" vertex="1" parent="p2-pool">
+<mxGeometry x="20" y="400" width="1900" height="140" as="geometry"/>
+</mxCell>
+<!-- Output: Discovery Call Booked -->
+<mxCell id="p2-step-15" value="Discovery Call&#xa;Booked (Leaders)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b2f2bb;strokeColor=#2f9e44;fontSize=10;fontStyle=1;" vertex="1" parent="p2-lane-output">
+<mxGeometry x="1540" y="10" width="140" height="50" as="geometry"/>
+</mxCell>
+<!-- Output: Course Purchased -->
+<mxCell id="p2-step-16" value="Course Purchased&#xa;$997 (ICs)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b2f2bb;strokeColor=#2f9e44;fontSize=10;fontStyle=1;" vertex="1" parent="p2-lane-output">
+<mxGeometry x="1540" y="75" width="140" height="50" as="geometry"/>
+</mxCell>
+<!-- End: SALES -->
+<mxCell id="p2-end-1" value="SALES" style="ellipse;whiteSpace=wrap;html=1;fillColor=#38b000;strokeColor=#2d6a4f;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="p2-lane-output">
+<mxGeometry x="1740" y="18" width="80" height="35" as="geometry"/>
+</mxCell>
+<!-- End: FULFILLMENT -->
+<mxCell id="p2-end-2" value="FULFILLMENT" style="ellipse;whiteSpace=wrap;html=1;fillColor=#38b000;strokeColor=#2d6a4f;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="p2-lane-output">
+<mxGeometry x="1740" y="83" width="100" height="35" as="geometry"/>
+</mxCell>
+<!-- ==================== ARROWS ==================== -->
+<!-- A1: Create Content → Publish (Owner r1, RIGHT) -->
+<mxCell id="p2-arrow-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="p2-lane-owner" source="p2-step-1" target="p2-step-2">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A2: Publish → Engage DMs (Owner r1, RIGHT) -->
+<mxCell id="p2-arrow-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="p2-lane-owner" source="p2-step-2" target="p2-step-3">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A3: Engage DMs → Direct to Website (Owner r1, RIGHT) -->
+<mxCell id="p2-arrow-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="p2-lane-owner" source="p2-step-3" target="p2-step-4">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A18: Leverage AE → Referral Asks (Owner r2, RIGHT) -->
+<mxCell id="p2-arrow-18" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="p2-lane-owner" source="p2-step-5" target="p2-step-6">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A4: Direct to Website → Website Fork (Owner r1 → AI r1, cross-lane RIGHT-DOWN) -->
+<mxCell id="p2-arrow-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="p2-pool" source="p2-step-4" target="p2-decision-1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A5: Website Fork → AI Readiness Quiz (Leader path, AI r1, RIGHT) -->
+<mxCell id="p2-arrow-5" value="Leader" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;exitX=1;exitY=0.25;entryX=0;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=9;" edge="1" parent="p2-lane-ai" source="p2-decision-1" target="p2-step-8">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A6: Website Fork → VSL Page (IC path, AI r1 → AI r2, RIGHT-DOWN) -->
+<mxCell id="p2-arrow-6" value="IC" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;exitX=1;exitY=0.75;entryX=0;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=9;" edge="1" parent="p2-lane-ai" source="p2-decision-1" target="p2-step-13">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A7: Quiz → Email Captured (AI r1, RIGHT) -->
+<mxCell id="p2-arrow-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="p2-lane-ai" source="p2-step-8" target="p2-step-9">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A8: Email Captured → Results Page (AI r1, RIGHT) -->
+<mxCell id="p2-arrow-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="p2-lane-ai" source="p2-step-9" target="p2-step-10">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A9: Results Page → Discovery Call Booked (AI r1 → Output r1, cross-lane RIGHT-DOWN) -->
+<mxCell id="p2-arrow-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="p2-pool" source="p2-step-10" target="p2-step-15">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A10: VSL → Course Purchased (AI r2 → Output r2, DOWN then RIGHT) -->
+<mxCell id="p2-arrow-10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" edge="1" parent="p2-pool" source="p2-step-13" target="p2-step-16">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A11: VSL → Nurture (AI r2, RIGHT) -->
+<mxCell id="p2-arrow-11" value="Non-buyers" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;dashed=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=8;" edge="1" parent="p2-lane-ai" source="p2-step-13" target="p2-step-14">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A12: Build Strategy → Build Msgs (AI r2, RIGHT) -->
+<mxCell id="p2-arrow-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="p2-lane-ai" source="p2-step-11" target="p2-step-12">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A13: Build Msgs → SmartLead (AI r2, RIGHT) -->
+<mxCell id="p2-arrow-13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;" edge="1" parent="p2-lane-ai" source="p2-step-12" target="p2-decision-2">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A14: SmartLead → Quiz (Leader targets, AI r2 → AI r1, RIGHT-UP within AI lane) -->
+<mxCell id="p2-arrow-14" value="Leaders" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;exitX=1;exitY=0.25;entryX=0;entryY=1;labelBackgroundColor=#ffffff;fontSize=9;" edge="1" parent="p2-lane-ai" source="p2-decision-2" target="p2-step-8">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A15: SmartLead → Course Purchased (IC targets, AI r2 → Output r2, DOWN-RIGHT) -->
+<mxCell id="p2-arrow-15" value="ICs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;exitX=0.5;exitY=1;entryX=0;entryY=1;labelBackgroundColor=#ffffff;fontSize=9;" edge="1" parent="p2-pool" source="p2-decision-2" target="p2-step-16">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A16: SmartLead → Handle Warm Replies (AI r2 → Owner r2, RIGHT-UP cross-lane) -->
+<mxCell id="p2-arrow-16" value="Warm replies" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;exitX=1;exitY=0;entryX=0;entryY=0.5;labelBackgroundColor=#ffffff;fontSize=8;" edge="1" parent="p2-pool" source="p2-decision-2" target="p2-step-7">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="560" y="235"/>
+<mxPoint x="560" y="95"/>
+</Array>
+</mxGeometry>
+</mxCell>
+<!-- A17: Handle Warm Replies → Discovery Call (Owner r2 → Output r1, RIGHT-DOWN) -->
+<mxCell id="p2-arrow-17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;exitX=1;exitY=0.5;entryX=0.3;entryY=0;" edge="1" parent="p2-pool" source="p2-step-7" target="p2-step-15">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A19: Referral Asks → Discovery Call (Owner r2 → Output r1, RIGHT-DOWN long) -->
+<mxCell id="p2-arrow-19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;exitX=1;exitY=1;entryX=0;entryY=1;" edge="1" parent="p2-pool" source="p2-step-6" target="p2-step-15">
+<mxGeometry relative="1" as="geometry">
+<Array as="points">
+<mxPoint x="380" y="130"/>
+<mxPoint x="380" y="540"/>
+<mxPoint x="1540" y="540"/>
+</Array>
+</mxGeometry>
+</mxCell>
+<!-- A20: Email Captured → Nurture (AI r1 → AI r2, RIGHT-DOWN within AI lane) -->
+<mxCell id="p2-arrow-20" value="Non-bookers" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;dashed=1;exitX=0.5;exitY=1;entryX=0;entryY=0;labelBackgroundColor=#ffffff;fontSize=8;" edge="1" parent="p2-lane-ai" source="p2-step-9" target="p2-step-14">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A21: Nurture → Discovery Call (AI r2 → Output r1, RIGHT-DOWN) -->
+<mxCell id="p2-arrow-21" value="Book call" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;dashed=1;exitX=1;exitY=0.25;entryX=0.7;entryY=0;labelBackgroundColor=#ffffff;fontSize=8;" edge="1" parent="p2-pool" source="p2-step-14" target="p2-step-15">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A22: Nurture → Course Purchased (AI r2 → Output r2, RIGHT-DOWN) -->
+<mxCell id="p2-arrow-22" value="Checkout" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#666666;strokeWidth=2;dashed=1;exitX=1;exitY=0.75;entryX=0.5;entryY=0;labelBackgroundColor=#ffffff;fontSize=8;" edge="1" parent="p2-pool" source="p2-step-14" target="p2-step-16">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A23: Discovery Call → SALES (Output r1, RIGHT) -->
+<mxCell id="p2-arrow-23" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2f9e44;strokeWidth=2;" edge="1" parent="p2-lane-output" source="p2-step-15" target="p2-end-1">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- A24: Course Purchased → FULFILLMENT (Output r2, RIGHT) -->
+<mxCell id="p2-arrow-24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2f9e44;strokeWidth=2;" edge="1" parent="p2-lane-output" source="p2-step-16" target="p2-end-2">
+<mxGeometry relative="1" as="geometry"/>
+</mxCell>
+<!-- ==================== CHANNEL LABELS ==================== -->
+<mxCell id="p2-ch1-label" value="CH1: LINKEDIN INBOUND" style="text;html=1;strokeColor=none;fillColor=#e3f2fd;align=center;verticalAlign=middle;fontSize=8;fontStyle=1;fontColor=#1565c0;rounded=1;" vertex="1" parent="p2-lane-owner">
+<mxGeometry x="40" y="0" width="140" height="12" as="geometry"/>
+</mxCell>
+<mxCell id="p2-ch3-label" value="CH3: REFERRALS" style="text;html=1;strokeColor=none;fillColor=#e8f5e9;align=center;verticalAlign=middle;fontSize=8;fontStyle=1;fontColor=#2e7d32;rounded=1;" vertex="1" parent="p2-lane-owner">
+<mxGeometry x="40" y="60" width="110" height="12" as="geometry"/>
+</mxCell>
+<mxCell id="p2-ch2-label" value="CH2: OUTBOUND AI" style="text;html=1;strokeColor=none;fillColor=#fff3e0;align=center;verticalAlign=middle;fontSize=8;fontStyle=1;fontColor=#e65100;rounded=1;" vertex="1" parent="p2-lane-ai">
+<mxGeometry x="40" y="100" width="120" height="12" as="geometry"/>
+</mxCell>
+<mxCell id="p2-nurture-label" value="NURTURE" style="text;html=1;strokeColor=none;fillColor=#fce4ec;align=center;verticalAlign=middle;fontSize=8;fontStyle=1;fontColor=#c62828;rounded=1;" vertex="1" parent="p2-lane-ai">
+<mxGeometry x="1280" y="100" width="70" height="12" as="geometry"/>
+</mxCell>
+<!-- ==================== LEGEND ==================== -->
+<mxCell id="p2-legend-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#e9ecef;" vertex="1" parent="1">
+<mxGeometry x="40" y="625" width="600" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="p2-legend-title" value="LEGEND:" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+<mxGeometry x="50" y="637" width="60" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="p2-leg-normal" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+<mxGeometry x="115" y="641" width="15" height="15" as="geometry"/>
+</mxCell>
+<mxCell id="p2-leg-normal-l" value="Normal" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=9;" vertex="1" parent="1">
+<mxGeometry x="133" y="637" width="45" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="p2-leg-highval" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fff0;strokeColor=#90EE90;strokeWidth=3;" vertex="1" parent="1">
+<mxGeometry x="185" y="641" width="15" height="15" as="geometry"/>
+</mxCell>
+<mxCell id="p2-leg-highval-l" value="High Value" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=9;" vertex="1" parent="1">
+<mxGeometry x="203" y="637" width="60" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="p2-leg-decision" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFD166;strokeColor=#f4a261;" vertex="1" parent="1">
+<mxGeometry x="270" y="641" width="15" height="15" as="geometry"/>
+</mxCell>
+<mxCell id="p2-leg-decision-l" value="Decision/Fork" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=9;" vertex="1" parent="1">
+<mxGeometry x="288" y="637" width="70" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="p2-leg-output" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b2f2bb;strokeColor=#2f9e44;" vertex="1" parent="1">
+<mxGeometry x="365" y="641" width="15" height="15" as="geometry"/>
+</mxCell>
+<mxCell id="p2-leg-output-l" value="Output" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=9;" vertex="1" parent="1">
+<mxGeometry x="383" y="637" width="45" height="20" as="geometry"/>
+</mxCell>
+<mxCell id="p2-leg-dashed" value="" style="endArrow=classic;html=1;strokeColor=#666666;strokeWidth=2;dashed=1;" edge="1" parent="1">
+<mxGeometry relative="1" as="geometry">
+<mxPoint x="440" y="649" as="sourcePoint"/>
+<mxPoint x="480" y="649" as="targetPoint"/>
+</mxGeometry>
+</mxCell>
+<mxCell id="p2-leg-dashed-l" value="Non-converter path" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=9;" vertex="1" parent="1">
+<mxGeometry x="485" y="637" width="100" height="20" as="geometry"/>
+</mxCell>
+</root>
+</mxGraphModel>
+</diagram>
+</mxfile>
